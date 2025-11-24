@@ -15,16 +15,7 @@ This guide will help you set up the project environment using the provided `requ
 
 ## Setting Up Your Environment
 
-### 1. Clone the Repository
-
-Clone the repository to your local machine using:
-
-```bash
-git clone https://github.com/Joshbazz/polymarket_copy_trader.git
-cd polymarket_copy_trader
-```
-
-### 2. Create a Virtual Environment
+### 1. Create a Virtual Environment
 
 Create a virtual environment to keep your dependencies isolated:
 
@@ -32,7 +23,7 @@ Create a virtual environment to keep your dependencies isolated:
 python -m venv venv
 ### This will create a directory named venv in your project folder.
 ```
-### 3. Activate the Virtual Environment
+### 2. Activate the Virtual Environment
 
 Activate the virtual environment using the following command:
 
@@ -45,7 +36,7 @@ On macOS/Linux:
 source venv/bin/activate
 ```
 
-### 4. Install the Required Dependencies
+### 3. Install the Required Dependencies
 
 Once your virtual environment is activated, install the required dependencies listed in requirements.txt:
 
@@ -54,7 +45,7 @@ pip install -r requirements.txt
 ## This command will install all the packages and their respective versions specified in the requirements.txt file.
 ```
 
-### 5. Deactivate the Virtual Environment
+### 4. Deactivate the Virtual Environment
 
 When you're done working on the project, you can deactivate the virtual environment using:
 
